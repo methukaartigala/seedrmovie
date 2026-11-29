@@ -464,7 +464,7 @@ class Api:
         return valid
 
     def _search_apibay(self, query):
-        url = f"https://apibay.org/q.php?q={urllib.parse.quote(query)}"
+        url = f"https://apibay.org/q.php?q={urllib.parse.quote(query)}&cat=201,202,207,205,208"
         try:
             response = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
             if response.status_code != 200:
